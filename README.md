@@ -29,7 +29,17 @@ I work as a security consultant, testing web, mobile, and network environments f
 | [unbounce](https://www.cve.org/CVERecord?id=CVE-2026-85574) | CWE-862 · Missing Authorization | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
 | [OCO-Server](https://www.cve.org/CVERecord?id=CVE-2026-114515) | CWE-862 · Missing Authorization | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
 | [BuddyForms](https://wpscan.com/vulnerability/ec14432b-e848-4c10-95a6-8eeba8bf7587) | CWE-862 · Missing Authorization | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [Dokploy](https://www.cve.org/CVERecord?id=CVE-2026-129991) | CWE-78 · OS Command Injection | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [User Registration Aide](https://wpscan.com/vulnerability/3336bba8-9e50-4c8b-9c3a-18355ff10284) | CWE-269 · Account Takeover | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
 | [oa-social-login](https://www.cve.org/CVERecord?id=CVE-2026-87982) | CWE-352 · Login CSRF | ![reserved](https://img.shields.io/badge/CVE_reserved-blue) |
+| [Dokploy](https://github.com/Dokploy/dokploy/security/advisories/GHSA-pfvx-m77f-6qr6) | CWE-639 · Cross-Organization IDOR | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
+| [guaardvark](https://github.com/guaardvark/guaardvark/security/advisories/GHSA-r8wc-h9f9-7fj8) | CWE-306 · Missing Authentication | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
+| [chartbrew](https://github.com/chartbrew/chartbrew/security/advisories/GHSA-3j6j-f573-5282) | Broken Access Control | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
+| [endatix](https://github.com/endatix/endatix/security/advisories/GHSA-2fgj-37f9-cwvc) | CWE-639 · Broken Object Level Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
+| [useSend](https://github.com/usesend/useSend/security/advisories/GHSA-jphh-px97-rhq7) | CWE-639 · Authorization Bypass | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
+| [koillection](https://github.com/benjaminjonard/koillection/security/advisories/GHSA-8g74-7x2p-wc6m) | CWE-862 · Missing Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
+| [chevereto](https://github.com/chevereto/chevereto/security/advisories/GHSA-rmhr-j77c-f7vq) | CWE-862 · Missing Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
+| [meteroid](https://github.com/meteroid-oss/meteroid/security/advisories/GHSA-p48x-h6mg-2fpg) | CWE-639 · Cross-Tenant IDOR | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [beikeshop](https://github.com/beikeshop/beikeshop/commit/cb86a36) | CWE-862 · Missing Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [Meelo](https://github.com/Arthi-chaud/Meelo/pull/2064) | Broken Access Control | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [IoTGateway](https://lab.tagroot.io/Community/Post/Security_Update__Configuration_of_the_Neuron_running_in_Docker_containers) | Missing Authentication | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
@@ -41,7 +51,7 @@ I work as a security consultant, testing web, mobile, and network environments f
 | [SlowBooks-Pro-2026](https://github.com/VonHoltenCodes/SlowBooks-Pro-2026/security/advisories/GHSA-rm5h-555g-vpjj) | CWE-362 · Race Condition | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [kosync-dotnet](https://github.com/jberlyn/kosync-dotnet/security/advisories/GHSA-pfqh-pjpr-4gcm) | CWE-284 · Improper Access Control | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [netclaw](https://github.com/netclaw-dev/netclaw/pull/2143) | CWE-862 · Missing Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
-| [duplicati](https://github.com/duplicati/duplicati/pull/7304) | CWE-200 · Information Exposure | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
+| [duplicati](https://github.com/duplicati/duplicati/security/advisories/GHSA-cpm5-cvvw-5m7p) | CWE-200 · Information Exposure | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [librarr](https://github.com/JeremiahM37/librarr/security/advisories/GHSA-368r-6vrp-m3pw) | CWE-306 · Missing Authentication | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [quickdrop](https://github.com/RoastSlav/quickdrop/security/advisories/GHSA-x5fx-8vq4-q2j5) | CWE-862 · Missing Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [quickdrop](https://github.com/RoastSlav/quickdrop/security/advisories/GHSA-jmp6-gfhm-xxvm) | CWE-942 · Permissive CORS Policy | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
