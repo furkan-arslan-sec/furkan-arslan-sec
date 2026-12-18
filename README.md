@@ -32,6 +32,7 @@ I work as a security consultant, testing web, mobile, and network environments f
 | [Dokploy](https://www.cve.org/CVERecord?id=CVE-2026-129991) | CWE-78 · OS Command Injection | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
 | [User Registration Aide](https://wpscan.com/vulnerability/3336bba8-9e50-4c8b-9c3a-18355ff10284) | CWE-269 · Account Takeover | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
 | [oa-social-login](https://www.cve.org/CVERecord?id=CVE-2026-87982) | CWE-352 · Login CSRF | ![reserved](https://img.shields.io/badge/CVE_reserved-blue) |
+| [Glossword](https://github.com/glosswordteam/Glossword/security/advisories/GHSA-qpvr-53ff-gfqj) | CWE-89 · SQL Injection | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [Dokploy](https://github.com/Dokploy/dokploy/security/advisories/GHSA-pfvx-m77f-6qr6) | CWE-639 · Cross-Organization IDOR | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [guaardvark](https://github.com/guaardvark/guaardvark/security/advisories/GHSA-r8wc-h9f9-7fj8) | CWE-306 · Missing Authentication | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [chartbrew](https://github.com/chartbrew/chartbrew/security/advisories/GHSA-3j6j-f573-5282) | Broken Access Control | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
