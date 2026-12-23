@@ -61,4 +61,11 @@ I work as a security consultant, testing web, mobile, and network environments f
 | [borg-ui](https://github.com/karanhudia/borg-ui/security/advisories/GHSA-q3w9-h887-65rc) | CWE-862 · Missing Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [stormkit](https://github.com/stormkit-io/stormkit-io/security/advisories/GHSA-jm56-phmm-663q) | CWE-862 · Missing Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [AzuraCast](https://github.com/AzuraCast/AzuraCast/security/advisories/GHSA-q3x9-qgv6-hgq3) | CWE-862 · Missing Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
+| [chartbrew](https://github.com/chartbrew/chartbrew/security/advisories/GHSA-qr8h-f5pf-v3xc) | Broken Access Control | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
+| [openshortlink](https://github.com/idhamsy/openshortlink/security/advisories/GHSA-9f2c-cqrr-gcqp) | CWE-639 · Authorization Bypass | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
+| [TeraSky vcf-automation](https://github.com/TeraSky-OSS/backstage-plugins/security/advisories/GHSA-x3rh-7pmj-7p27) | CWE-862 · Missing Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
+| [TeraSky kyverno-policy-reports](https://github.com/TeraSky-OSS/backstage-plugins/security/advisories/GHSA-xmjw-ppr2-6rhw) | CWE-22 · Path Traversal / Authorization Bypass | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
+| [TeraSky spectrocloud](https://github.com/TeraSky-OSS/backstage-plugins/security/advisories/GHSA-5p8q-2f2h-mw3x) | CWE-863 · Incorrect Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
+| [TeraSky crossplane-resources](https://github.com/TeraSky-OSS/backstage-plugins/security/advisories/GHSA-f69j-f92j-qh6w) | CWE-863 · Incorrect Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
+| [TeraSky kro-resources](https://github.com/TeraSky-OSS/backstage-plugins/security/advisories/GHSA-f567-grwx-7f59) | CWE-863 · Incorrect Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [InstagramToMealie](https://github.com/JoTec2002/InstagramToMealie/pull/75) | CWE-918 · SSRF / LFI | ![pending](https://img.shields.io/badge/pending-dfb317) |
