@@ -68,4 +68,6 @@ I work as a security consultant, testing web, mobile, and network environments f
 | [TeraSky spectrocloud](https://github.com/TeraSky-OSS/backstage-plugins/security/advisories/GHSA-5p8q-2f2h-mw3x) | CWE-863 · Incorrect Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [TeraSky crossplane-resources](https://github.com/TeraSky-OSS/backstage-plugins/security/advisories/GHSA-f69j-f92j-qh6w) | CWE-863 · Incorrect Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [TeraSky kro-resources](https://github.com/TeraSky-OSS/backstage-plugins/security/advisories/GHSA-f567-grwx-7f59) | CWE-863 · Incorrect Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
+| [Redmine DMSF](https://github.com/picman/redmine_dmsf/security/advisories/GHSA-8ghq-rqhm-6hgh) | CWE-639 · Authorization Bypass | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
+| [Redmine Code Review](https://github.com/haru/redmine_code_review/security/advisories/GHSA-p4q3-xjgj-hxr8) | CWE-639 · Cross-Project IDOR | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [InstagramToMealie](https://github.com/JoTec2002/InstagramToMealie/pull/75) | CWE-918 · SSRF / LFI | ![pending](https://img.shields.io/badge/pending-dfb317) |
