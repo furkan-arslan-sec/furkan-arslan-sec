@@ -70,4 +70,5 @@ I work as a security consultant, testing web, mobile, and network environments f
 | [TeraSky kro-resources](https://github.com/TeraSky-OSS/backstage-plugins/security/advisories/GHSA-f567-grwx-7f59) | CWE-863 · Incorrect Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [Redmine DMSF](https://github.com/picman/redmine_dmsf/security/advisories/GHSA-8ghq-rqhm-6hgh) | CWE-639 · Authorization Bypass | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [Redmine Code Review](https://github.com/haru/redmine_code_review/security/advisories/GHSA-p4q3-xjgj-hxr8) | CWE-639 · Cross-Project IDOR | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
+| [VibeNVR](https://github.com/spupuz/VibeNVR/security/advisories/GHSA-v536-qpjq-fwgg) | CWE-200 · Information Exposure | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [InstagramToMealie](https://github.com/JoTec2002/InstagramToMealie/pull/75) | CWE-918 · SSRF / LFI | ![pending](https://img.shields.io/badge/pending-dfb317) |
