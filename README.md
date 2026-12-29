@@ -73,4 +73,6 @@ I work as a security consultant, testing web, mobile, and network environments f
 | [Redmine Code Review](https://github.com/haru/redmine_code_review/security/advisories/GHSA-p4q3-xjgj-hxr8) | CWE-639 · Cross-Project IDOR | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [VibeNVR](https://github.com/spupuz/VibeNVR/security/advisories/GHSA-v536-qpjq-fwgg) | CWE-200 · Information Exposure | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [OpenGRC](https://github.com/LeeMangold/OpenGRC/security/advisories/GHSA-7ww2-x6x4-x7rw) | CWE-306 · Missing Authentication | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
+| [Seal Report](https://github.com/ariacom/Seal-Report/security/advisories/GHSA-q9pc-wr26-v9cv) | CWE-436 · Remote Code Execution | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
+| [WeddingShare / Memtly](https://github.com/Memtly/Memtly.Community/security/advisories/GHSA-rfwv-hq4r-rph2) | CWE-862 · Missing Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [InstagramToMealie](https://github.com/JoTec2002/InstagramToMealie/pull/75) | CWE-918 · SSRF / LFI | ![pending](https://img.shields.io/badge/pending-dfb317) |
