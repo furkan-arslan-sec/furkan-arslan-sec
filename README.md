@@ -31,7 +31,8 @@ I work as a security consultant, testing web, mobile, and network environments f
 | [BuddyForms](https://wpscan.com/vulnerability/ec14432b-e848-4c10-95a6-8eeba8bf7587) | CWE-862 · Missing Authorization | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
 | [Dokploy](https://www.cve.org/CVERecord?id=CVE-2026-129991) | CWE-78 · OS Command Injection | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
 | [User Registration Aide](https://wpscan.com/vulnerability/3336bba8-9e50-4c8b-9c3a-18355ff10284) | CWE-269 · Account Takeover | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
-| [oa-social-login](https://www.cve.org/CVERecord?id=CVE-2026-87982) | CWE-352 · Login CSRF | ![reserved](https://img.shields.io/badge/CVE_reserved-blue) |
+| [oa-social-login](https://www.cve.org/CVERecord?id=CVE-2026-87982) | CWE-352 · Login CSRF | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [wcfm-marketplace-rest-api](https://wpscan.com/vulnerability/d142c9ea-a044-45fe-b496-193b02c32cbe) | CWE-639 · Cross-Vendor IDOR | ![reserved](https://img.shields.io/badge/CVE_reserved-blue) |
 | [Glossword](https://github.com/glosswordteam/Glossword/security/advisories/GHSA-qpvr-53ff-gfqj) | CWE-89 · SQL Injection | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [Dokploy](https://github.com/Dokploy/dokploy/security/advisories/GHSA-pfvx-m77f-6qr6) | CWE-639 · Cross-Organization IDOR | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [guaardvark](https://github.com/guaardvark/guaardvark/security/advisories/GHSA-r8wc-h9f9-7fj8) | CWE-306 · Missing Authentication | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
@@ -71,4 +72,5 @@ I work as a security consultant, testing web, mobile, and network environments f
 | [Redmine DMSF](https://github.com/picman/redmine_dmsf/security/advisories/GHSA-8ghq-rqhm-6hgh) | CWE-639 · Authorization Bypass | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [Redmine Code Review](https://github.com/haru/redmine_code_review/security/advisories/GHSA-p4q3-xjgj-hxr8) | CWE-639 · Cross-Project IDOR | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [VibeNVR](https://github.com/spupuz/VibeNVR/security/advisories/GHSA-v536-qpjq-fwgg) | CWE-200 · Information Exposure | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
+| [OpenGRC](https://github.com/LeeMangold/OpenGRC/security/advisories/GHSA-7ww2-x6x4-x7rw) | CWE-306 · Missing Authentication | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [InstagramToMealie](https://github.com/JoTec2002/InstagramToMealie/pull/75) | CWE-918 · SSRF / LFI | ![pending](https://img.shields.io/badge/pending-dfb317) |
