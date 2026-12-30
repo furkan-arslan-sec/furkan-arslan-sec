@@ -34,6 +34,8 @@ I work as a security consultant, testing web, mobile, and network environments f
 | [oa-social-login](https://www.cve.org/CVERecord?id=CVE-2026-87982) | CWE-352 · Login CSRF | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
 | [MiroTalk SFU](https://www.cve.org/CVERecord?id=CVE-2026-162528) | CWE-306 · Missing Authentication | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
 | [openDCIM](https://www.cve.org/CVERecord?id=CVE-2026-162566) | CWE-288 · Authentication Bypass | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [DoliMods FileManager](https://www.cve.org/CVERecord?id=CVE-2026-162660) | CWE-862 · Missing Authorization | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [websync](https://www.cve.org/CVERecord?id=CVE-2026-162194) | CWE-78 · OS Command Injection | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
 | [wcfm-marketplace-rest-api](https://wpscan.com/vulnerability/d142c9ea-a044-45fe-b496-193b02c32cbe) | CWE-639 · Cross-Vendor IDOR | ![reserved](https://img.shields.io/badge/CVE_reserved-blue) |
 | [Glossword](https://github.com/glosswordteam/Glossword/security/advisories/GHSA-qpvr-53ff-gfqj) | CWE-89 · SQL Injection | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [Dokploy](https://github.com/Dokploy/dokploy/security/advisories/GHSA-pfvx-m77f-6qr6) | CWE-639 · Cross-Organization IDOR | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
@@ -77,4 +79,5 @@ I work as a security consultant, testing web, mobile, and network environments f
 | [OpenGRC](https://github.com/LeeMangold/OpenGRC/security/advisories/GHSA-7ww2-x6x4-x7rw) | CWE-306 · Missing Authentication | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [Seal Report](https://github.com/ariacom/Seal-Report/security/advisories/GHSA-q9pc-wr26-v9cv) | CWE-436 · Remote Code Execution | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [WeddingShare / Memtly](https://github.com/Memtly/Memtly.Community/security/advisories/GHSA-rfwv-hq4r-rph2) | CWE-862 · Missing Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
+| [Tracktor](https://github.com/javedh-dev/tracktor/security/advisories/GHSA-8hx4-v7fq-3r4q) | CWE-288 · Authentication Bypass | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [InstagramToMealie](https://github.com/JoTec2002/InstagramToMealie/pull/75) | CWE-918 · SSRF / LFI | ![pending](https://img.shields.io/badge/pending-dfb317) |
