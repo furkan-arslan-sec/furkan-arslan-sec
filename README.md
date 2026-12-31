@@ -27,47 +27,53 @@ I work as a security consultant, testing web, mobile, and network environments f
 | Project | Class | Status |
 |---|---|---|
 | [unbounce](https://www.cve.org/CVERecord?id=CVE-2026-85574) | CWE-862 · Missing Authorization | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
-| [OCO-Server](https://www.cve.org/CVERecord?id=CVE-2026-114515) | CWE-862 · Missing Authorization | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [OCO-Server](https://github.com/schorschii/OCO-Server/security/advisories/GHSA-34mv-3gjp-gf53) | CWE-862 · Missing Authorization | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
 | [BuddyForms](https://wpscan.com/vulnerability/ec14432b-e848-4c10-95a6-8eeba8bf7587) | CWE-862 · Missing Authorization | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
-| [Dokploy](https://www.cve.org/CVERecord?id=CVE-2026-129991) | CWE-78 · OS Command Injection | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [Dokploy](https://github.com/Dokploy/dokploy/security/advisories/GHSA-2gq3-9q77-8hgv) | CWE-78 · OS Command Injection | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
 | [User Registration Aide](https://wpscan.com/vulnerability/3336bba8-9e50-4c8b-9c3a-18355ff10284) | CWE-269 · Account Takeover | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
 | [oa-social-login](https://www.cve.org/CVERecord?id=CVE-2026-87982) | CWE-352 · Login CSRF | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
 | [MiroTalk SFU](https://www.cve.org/CVERecord?id=CVE-2026-162528) | CWE-306 · Missing Authentication | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
 | [openDCIM](https://www.cve.org/CVERecord?id=CVE-2026-162566) | CWE-288 · Authentication Bypass | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
 | [DoliMods FileManager](https://www.cve.org/CVERecord?id=CVE-2026-162660) | CWE-862 · Missing Authorization | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
 | [websync](https://www.cve.org/CVERecord?id=CVE-2026-162194) | CWE-78 · OS Command Injection | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [Magic](https://www.cve.org/CVERecord?id=CVE-2026-162879) | CWE-22 · Path Traversal | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [stormkit](https://www.cve.org/CVERecord?id=CVE-2026-163473) | CWE-306 · Missing Authentication | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [stormkit](https://www.cve.org/CVERecord?id=CVE-2026-163474) | CWE-306 · Missing Authentication | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [guaardvark](https://www.cve.org/CVERecord?id=CVE-2026-163464) | CWE-306 · Missing Authentication | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [guaardvark](https://www.cve.org/CVERecord?id=CVE-2026-163465) | CWE-306 · Missing Authentication | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [chartbrew](https://www.cve.org/CVERecord?id=CVE-2026-163466) | CWE-639 · Authorization Bypass | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [chartbrew](https://www.cve.org/CVERecord?id=CVE-2026-163467) | CWE-639 · Authorization Bypass | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [Dokploy](https://www.cve.org/CVERecord?id=CVE-2026-163475) | CWE-639 · Cross-Organization IDOR | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [Dokploy](https://www.cve.org/CVERecord?id=CVE-2026-163476) | CWE-639 · Authorization Bypass | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [Dokploy](https://www.cve.org/CVERecord?id=CVE-2026-163477) | CWE-639 · Authorization Bypass | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [Dokploy](https://www.cve.org/CVERecord?id=CVE-2026-163478) | CWE-639 · Authorization Bypass | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [librarr](https://www.cve.org/CVERecord?id=CVE-2026-163463) | CWE-306 · Missing Authentication | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [openshortlink](https://www.cve.org/CVERecord?id=CVE-2026-163481) | CWE-639 · Authorization Bypass | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [useSend](https://www.cve.org/CVERecord?id=CVE-2026-163469) | CWE-639 · Authorization Bypass | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [AzuraCast](https://www.cve.org/CVERecord?id=CVE-2026-121430) | CWE-862 · Missing Authorization | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [Explo](https://www.cve.org/CVERecord?id=CVE-2026-163472) | CWE-22 · Path Traversal | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [koillection](https://www.cve.org/CVERecord?id=CVE-2026-163468) | CWE-862 · Missing Authorization | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [chevereto](https://www.cve.org/CVERecord?id=CVE-2026-163470) | CWE-862 · Missing Authorization | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [endatix](https://www.cve.org/CVERecord?id=CVE-2026-163482) | CWE-639 · Broken Object Level Authorization | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [distr](https://www.cve.org/CVERecord?id=CVE-2026-163471) | CWE-639 · Authorization Bypass | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [borg-ui](https://www.cve.org/CVERecord?id=CVE-2026-163480) | CWE-862 · Missing Authorization | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [containarium](https://www.cve.org/CVERecord?id=CVE-2026-163485) | CWE-639 · Authorization Bypass | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [quickdrop](https://www.cve.org/CVERecord?id=CVE-2026-163479) | CWE-942 · Permissive CORS Policy | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [SlowBooks-Pro-2026](https://www.cve.org/CVERecord?id=CVE-2026-163483) | CWE-362 · Race Condition | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [picpeak](https://www.cve.org/CVERecord?id=CVE-2026-163484) | CWE-862 · Missing Authorization | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
 | [wcfm-marketplace-rest-api](https://wpscan.com/vulnerability/d142c9ea-a044-45fe-b496-193b02c32cbe) | CWE-639 · Cross-Vendor IDOR | ![reserved](https://img.shields.io/badge/CVE_reserved-blue) |
+| [MyEMS](https://github.com/MyEMS/myems/security/advisories/GHSA-pm7w-p78m-gxvr) | CWE-307 · Account Takeover | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [Glossword](https://github.com/glosswordteam/Glossword/security/advisories/GHSA-qpvr-53ff-gfqj) | CWE-89 · SQL Injection | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
-| [Dokploy](https://github.com/Dokploy/dokploy/security/advisories/GHSA-pfvx-m77f-6qr6) | CWE-639 · Cross-Organization IDOR | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
-| [guaardvark](https://github.com/guaardvark/guaardvark/security/advisories/GHSA-r8wc-h9f9-7fj8) | CWE-306 · Missing Authentication | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
-| [chartbrew](https://github.com/chartbrew/chartbrew/security/advisories/GHSA-3j6j-f573-5282) | Broken Access Control | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
-| [endatix](https://github.com/endatix/endatix/security/advisories/GHSA-2fgj-37f9-cwvc) | CWE-639 · Broken Object Level Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
-| [useSend](https://github.com/usesend/useSend/security/advisories/GHSA-jphh-px97-rhq7) | CWE-639 · Authorization Bypass | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
-| [koillection](https://github.com/benjaminjonard/koillection/security/advisories/GHSA-8g74-7x2p-wc6m) | CWE-862 · Missing Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
-| [chevereto](https://github.com/chevereto/chevereto/security/advisories/GHSA-rmhr-j77c-f7vq) | CWE-862 · Missing Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [meteroid](https://github.com/meteroid-oss/meteroid/security/advisories/GHSA-p48x-h6mg-2fpg) | CWE-639 · Cross-Tenant IDOR | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [beikeshop](https://github.com/beikeshop/beikeshop/commit/cb86a36) | CWE-862 · Missing Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [Meelo](https://github.com/Arthi-chaud/Meelo/pull/2064) | Broken Access Control | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [IoTGateway](https://lab.tagroot.io/Community/Post/Security_Update__Configuration_of_the_Neuron_running_in_Docker_containers) | Missing Authentication | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
-| [Explo](https://github.com/LumePart/Explo/security/advisories/GHSA-46w2-ccf7-8gfg) | CWE-22 · Path Traversal | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [open-nvr](https://github.com/open-nvr/open-nvr/pull/398) | CWE-862 · Missing Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
-| [picpeak](https://github.com/PicPeak/picpeak/security/advisories/GHSA-9h7q-2jpf-vj85) | CWE-862 · Missing Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
-| [distr](https://github.com/distr-sh/distr/security/advisories/GHSA-82q6-p4x6-j844) | CWE-863 · Incorrect Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [K7](https://github.com/kaybi-gh/K7/security/advisories/GHSA-gjgx-c452-93cj) | CWE-863 · Incorrect Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
-| [SlowBooks-Pro-2026](https://github.com/VonHoltenCodes/SlowBooks-Pro-2026/security/advisories/GHSA-rm5h-555g-vpjj) | CWE-362 · Race Condition | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [kosync-dotnet](https://github.com/jberlyn/kosync-dotnet/security/advisories/GHSA-pfqh-pjpr-4gcm) | CWE-284 · Improper Access Control | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [netclaw](https://github.com/netclaw-dev/netclaw/pull/2143) | CWE-862 · Missing Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [duplicati](https://github.com/duplicati/duplicati/security/advisories/GHSA-cpm5-cvvw-5m7p) | CWE-200 · Information Exposure | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
-| [librarr](https://github.com/JeremiahM37/librarr/security/advisories/GHSA-368r-6vrp-m3pw) | CWE-306 · Missing Authentication | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [quickdrop](https://github.com/RoastSlav/quickdrop/security/advisories/GHSA-x5fx-8vq4-q2j5) | CWE-862 · Missing Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
-| [quickdrop](https://github.com/RoastSlav/quickdrop/security/advisories/GHSA-jmp6-gfhm-xxvm) | CWE-942 · Permissive CORS Policy | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
-| [containarium](https://github.com/footprintai/containarium/security/advisories/GHSA-vmxr-r78x-mprm) | CWE-862 · Missing Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
-| [stormkit](https://github.com/stormkit-io/stormkit-io/security/advisories/GHSA-pv6p-wfvx-gcqx) | CWE-306 · Missing Authentication | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
-| [borg-ui](https://github.com/karanhudia/borg-ui/security/advisories/GHSA-q3w9-h887-65rc) | CWE-862 · Missing Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
-| [stormkit](https://github.com/stormkit-io/stormkit-io/security/advisories/GHSA-jm56-phmm-663q) | CWE-862 · Missing Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
-| [AzuraCast](https://github.com/AzuraCast/AzuraCast/security/advisories/GHSA-q3x9-qgv6-hgq3) | CWE-862 · Missing Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
-| [chartbrew](https://github.com/chartbrew/chartbrew/security/advisories/GHSA-qr8h-f5pf-v3xc) | Broken Access Control | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
-| [openshortlink](https://github.com/idhamsy/openshortlink/security/advisories/GHSA-9f2c-cqrr-gcqp) | CWE-639 · Authorization Bypass | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [TeraSky vcf-automation](https://github.com/TeraSky-OSS/backstage-plugins/security/advisories/GHSA-x3rh-7pmj-7p27) | CWE-862 · Missing Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [TeraSky kyverno-policy-reports](https://github.com/TeraSky-OSS/backstage-plugins/security/advisories/GHSA-xmjw-ppr2-6rhw) | CWE-22 · Path Traversal / Authorization Bypass | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [TeraSky spectrocloud](https://github.com/TeraSky-OSS/backstage-plugins/security/advisories/GHSA-5p8q-2f2h-mw3x) | CWE-863 · Incorrect Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
