@@ -62,6 +62,7 @@ I work as a security consultant, testing web, mobile, and network environments f
 | [SlowBooks-Pro-2026](https://www.cve.org/CVERecord?id=CVE-2026-163483) | CWE-362 · Race Condition | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
 | [picpeak](https://www.cve.org/CVERecord?id=CVE-2026-163484) | CWE-862 · Missing Authorization | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
 | [wcfm-marketplace-rest-api](https://wpscan.com/vulnerability/d142c9ea-a044-45fe-b496-193b02c32cbe) | CWE-639 · Cross-Vendor IDOR | ![reserved](https://img.shields.io/badge/CVE_reserved-blue) |
+| [Password Manager](https://github.com/eusonlito/Password-Manager/security/advisories/GHSA-69hg-5248-gjcw) | CWE-79 · Stored XSS | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [MyEMS](https://github.com/MyEMS/myems/security/advisories/GHSA-pm7w-p78m-gxvr) | CWE-307 · Account Takeover | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [Glossword](https://github.com/glosswordteam/Glossword/security/advisories/GHSA-qpvr-53ff-gfqj) | CWE-89 · SQL Injection | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [meteroid](https://github.com/meteroid-oss/meteroid/security/advisories/GHSA-p48x-h6mg-2fpg) | CWE-639 · Cross-Tenant IDOR | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
