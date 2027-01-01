@@ -41,6 +41,8 @@ I work as a security consultant, testing web, mobile, and network environments f
 | [stormkit](https://www.cve.org/CVERecord?id=CVE-2026-163474) | CWE-306 · Missing Authentication | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
 | [guaardvark](https://www.cve.org/CVERecord?id=CVE-2026-163464) | CWE-306 · Missing Authentication | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
 | [guaardvark](https://www.cve.org/CVERecord?id=CVE-2026-163465) | CWE-306 · Missing Authentication | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [Cozy-Nest](https://www.cve.org/CVERecord?id=CVE-2027-26730) | CWE-306 · Missing Authentication | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
+| [Jellyfin-MonWUI-Plugin](https://www.cve.org/CVERecord?id=CVE-2027-26756) | CWE-306 · Missing Authentication | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
 | [chartbrew](https://www.cve.org/CVERecord?id=CVE-2026-163466) | CWE-639 · Authorization Bypass | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
 | [chartbrew](https://www.cve.org/CVERecord?id=CVE-2026-163467) | CWE-639 · Authorization Bypass | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
 | [Dokploy](https://www.cve.org/CVERecord?id=CVE-2026-163475) | CWE-639 · Cross-Organization IDOR | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
