@@ -66,6 +66,10 @@ I work as a security consultant, testing web, mobile, and network environments f
 | [SlowBooks-Pro-2026](https://www.cve.org/CVERecord?id=CVE-2026-163483) | CWE-362 · Race Condition | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
 | [picpeak](https://www.cve.org/CVERecord?id=CVE-2026-163484) | CWE-862 · Missing Authorization | ![published](https://img.shields.io/badge/CVE_published-brightgreen) |
 | [wcfm-marketplace-rest-api](https://wpscan.com/vulnerability/d142c9ea-a044-45fe-b496-193b02c32cbe) | CWE-639 · Cross-Vendor IDOR | ![reserved](https://img.shields.io/badge/CVE_reserved-blue) |
+| [i-librarian-free](https://github.com/mkucej/i-librarian-free/security/advisories/GHSA-c879-wwwp-xrmh) | CWE-78 · OS Command Injection | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
+| [CASA](https://github.com/rubyforgood/casa/security/advisories/GHSA-3hq7-5676-c8cp) | CWE-639 · Broken Object Level Authorization | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
+| [liquid](https://github.com/shrihari-prakash/liquid/security/advisories/GHSA-rxg8-75m9-2mc9) | CWE-338 · Account Takeover | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
+| [wanderer](https://github.com/open-wanderer/wanderer/security/advisories/GHSA-9pmf-2473-h224) | CWE-200 · Information Exposure | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [Password Manager](https://github.com/eusonlito/Password-Manager/security/advisories/GHSA-69hg-5248-gjcw) | CWE-79 · Stored XSS | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [MyEMS](https://github.com/MyEMS/myems/security/advisories/GHSA-pm7w-p78m-gxvr) | CWE-307 · Account Takeover | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
 | [Glossword](https://github.com/glosswordteam/Glossword/security/advisories/GHSA-qpvr-53ff-gfqj) | CWE-89 · SQL Injection | ![fixed](https://img.shields.io/badge/fixed-brightgreen) |
